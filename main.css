@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0b0f1a;
+    color: white;
+    overflow-x: hidden;
+}
+
+.bg-blur {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 30%, #2b2b2b, transparent),
+                radial-gradient(circle at 80% 70%, #ecb754, transparent);
+    filter: blur(120px);
+    z-index: -1;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 56px;
+    background: linear-gradient(45deg, #fff, #c9a46c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.job {
+    color: #c9a46c;
+    margin: 10px 0;
+}
+
+.desc {
+    margin-bottom: 25px;
+}
+.divider {
+    width: 150%;
+    height: 2px;
+    top: 380px;
+    position: absolute;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #c9a46c,
+        transparent
+    );
+    box-shadow: 0 0 10px #c9a46c;
+}
+.divideri {
+    width: 150%;
+    height: 2px;
+    top: 600px;
+    position: absolute;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #c9a46c,
+        transparent
+    );
+    box-shadow: 0 0 10px #c9a46c;
+}
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(45deg, #c9a46c, #f0d9a7);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.hero-img img {
+    width: 450px;
+}
+
+.glass {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.about {
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    text-align: center;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.skill-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.skill {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.skill img {
+    width: 28px;
+    height: 28px;
+}
+
+.skills .container.h2 {
+    margin-top: 50px;
+}
+
+.skill:hover {
+    transform: translateY(-5px) scale(1.05);
+    background: rgba(201,164,108,0.2);
+}
+
+.footer-top {
+    margin-bottom: 25px;
+}
+
+.contact-text {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    display: inline-block;
+}
+
+.social-text {
+    color: #c49b4d; 
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.footer-bottom {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+        background: rgba(255,255,255,0.06);
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 10px;
+    min-width: 200px;
+}
+
+.icon-box {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-right: 12px;
+}
+
+.ig-icon {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.wa-icon {
+    background-color: #25d366;
+}
+
+.icon-box img {
+    width: 22px;
+    height: 22px;
+    filter: brightness(0) invert(1); 
+}
+
+.contact-item span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-img {
+        margin-top: 20px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contacts {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 500px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
